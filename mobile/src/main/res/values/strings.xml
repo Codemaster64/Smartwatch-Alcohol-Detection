@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SoberFlow</string>
+    <string name="qs_bac_label">Current BAC</string>
+    <string name="qs_add_label">Add Alcohol</string>
+    <string name="widget_bac_desc">Adaptive BAC &amp; Watch Monitor (resizes from 1x1 to 4x4+).</string>
+    <string name="widget_add_desc">1x1 quick-add alcohol shortcut button.</string>
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">SoberFlow</string>
+    <string name="tile_monitor_label">BAC Monitor</string>
+    <string name="tile_monitor_desc">Live calculated promille, sober countdown, and Pixel Watch heart-rate delta.</string>
+    <string name="tile_quick_add_label">Quick Add Drink</string>
+    <string name="tile_quick_add_desc">One-tap +Beer, +Wine, +Shot, and +Custom shortcuts.</string>
+    <string name="comp_bac_label">Current BAC (‰)</string>
+    <string name="comp_add_label">Add Alcohol</string>
+</resources>
